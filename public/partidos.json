@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-12T17:42:46.628Z",
+  "actualizado": "2026-12-13T16:59:37.861Z",
   "total": 4,
   "partidos": [
     {
       "categoria": "Cadete Masc. Pref.\nPRIMERA 3ª DIVISION\nGRUPO 3",
-      "encuentro": "HA BASKET \"A\"\nESTUDIO B",
-      "fecha": "12/12/2026 18:15",
-      "campo": "ARGANZUELA, CENTRO INTEGRADO\nC/ PALOS DE LA FRONTERA, 40, Madrid"
+      "encuentro": "HA BASKET \"A\"\nOROQUIETA ESPINILLO C.D.E.",
+      "fecha": "19/12/2026 19:45",
+      "campo": "GALLUR, PDVO. MPAL.\nGALLUR, 2, Madrid"
     },
     {
       "categoria": "Junior Masc. Pref.\nPRIMERA 4ª DIVISION\nGRUPO 3",
@@ -22,9 +22,9 @@
     },
     {
       "categoria": "Infantil Masc. Pref.\nPRIMERA 2ª DIVISION\nGRUPO 1",
-      "encuentro": "HA BASKET\nADC BOADILLA \"B\"",
-      "fecha": "12/12/2026 15:15",
-      "campo": "GALLUR, PDVO. MPAL.\nGALLUR, 2, Madrid"
+      "encuentro": "VILLA DE ALGETE\nHA BASKET",
+      "fecha": "19/12/2026 11:30",
+      "campo": "CEIP PADRE JERONIMO, PABELLON\nALCALA, 80, Algete"
     }
   ]
 }
